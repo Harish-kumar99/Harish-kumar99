@@ -78,6 +78,20 @@ I enjoy solving engineering problems, improving application performance and expl
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
+## 🚀 Featured Project
+
+### **EventOrganise — Event Management & Booking Platform**
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-brightgreen?style=flat-square)](https://harish-kumar99.github.io/event-project/)
+[![GitHub Repo](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/Harish-kumar99/event-project)
+
+A full-stack MERN application for discovering events, verifying bookings via email OTP, and managing events, seat inventory, and confirmations through user and admin dashboards.
+
+- **Architecture & Stack:** React 19, Vite, Tailwind CSS, Node.js, Express 5, MongoDB (Mongoose), JWT authentication.
+- **Security & Verification:** Role-based access control (`user` / `admin`), `bcryptjs` password hashing, and 6-digit email OTP verification backed by MongoDB TTL auto-expiry (`5 min`).
+- **Cloud Email Reliability:** Implemented an HTTPS email delivery pipeline (Google Apps Script Web App relay with Nodemailer fallback) to bypass SMTP port blocks on cloud free-tier hosting.
+- **Booking & Admin Workflows:** Debounced search across title/category/location, booking lifecycle management, and admin confirmation with live seat availability updates.
+- **Deployment:** Frontend automated via GitHub Actions to **GitHub Pages**, backend hosted on **Render**, and database on **MongoDB Atlas**.
+
 ## 🏆 Achievements
 
 - Solved **640+ DSA problems** across coding platforms.
