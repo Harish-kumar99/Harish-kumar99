@@ -1,12 +1,12 @@
 # Hi, I'm Harish 👋
 
-### Backend-focused Software Engineer | Node.js | TypeScript | AWS
+### Backend-Heavy Full Stack Software Engineer | Node.js | TypeScript | AWS | Generative AI
 
-I am a Software Engineer with **4.5+ years of experience** building backend services, REST APIs, integrations and scalable enterprise applications.
+I am a Software Engineer with **4.5+ years of experience** building backend services, REST APIs, scalable enterprise applications and cloud infrastructure.
 
-Currently working at **Suzuki Digital**, focusing on backend engineering, cloud infrastructure, service modernization and reliable production systems.
+My core work centers on **Node.js, TypeScript, NestJS and AWS**, alongside a growing specialization in AI-powered backend applications, LLM integrations, RAG pipelines and vector databases.
 
-I enjoy solving engineering problems, improving application performance and exploring how AI can make software development more efficient.
+I focus on building reliable, maintainable software systems and practical AI solutions.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)](https://harish-kumar99.github.io/portfolio-website/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harish-0b61071aa/)
@@ -17,12 +17,14 @@ I enjoy solving engineering problems, improving application performance and expl
 ## 👨‍💻 About Me
 
 - 🔭 Currently working as a Software Engineer at Suzuki Digital.
-- ⚙️ Experienced in building backend services using Node.js, TypeScript and NestJS.
-- ☁️ Hands-on experience with AWS, ECS, Lambda, API Gateway and cloud infrastructure.
-- 🏗️ Interested in system design, distributed systems and backend modernization.
-- 🤖 Exploring LLMs, AI integrations and agentic development workflows.
-- ✍️ I write about software engineering, AI and technology.
-- 🧩 Solved 640+ Data Structures and Algorithms problems.
+- ⚙️ Backend engineering with Node.js, TypeScript, Express.js and NestJS.
+- 🛠️ Building REST APIs, enterprise applications and cloud-based services.
+- ☁️ Hands-on AWS experience across Lambda, ECS, API Gateway and cloud infrastructure.
+- 🤖 Exploring Generative AI, LLMs, RAG pipelines, embeddings and vector search.
+- 🧪 Building local AI applications using Python, Ollama, Gemma and ChromaDB.
+- 🏗️ Interested in system design, distributed systems, AI agents and backend architecture.
+- ✍️ Writing technical articles about software engineering and AI.
+- 🧩 Solved 640+ DSA problems.
 
 ## 💼 Professional Experience
 
@@ -78,7 +80,22 @@ I enjoy solving engineering problems, improving application performance and expl
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## 🚀 Featured Project
+**AI & Generative AI**
+
+![LLMs](https://img.shields.io/badge/LLMs-4A5568?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative_AI-6B46C1?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-2B6CB0?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-2C7A7B?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-319795?style=flat-square)
+![Vector Search](https://img.shields.io/badge/Vector_Search-38A169?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
+![Gemma](https://img.shields.io/badge/Gemma-4285F4?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square)
+
+## 🚀 Featured Projects
 
 ### **EventOrganise — Event Management & Booking Platform**
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-brightgreen?style=flat-square)](https://harish-kumar99.github.io/event-project/)
@@ -91,6 +108,17 @@ A full-stack MERN application for discovering events, verifying bookings via ema
 - **Cloud Email Reliability:** Implemented an HTTPS email delivery pipeline (Google Apps Script Web App relay with Nodemailer fallback) to bypass SMTP port blocks on cloud free-tier hosting.
 - **Booking & Admin Workflows:** Debounced search across title/category/location, booking lifecycle management, and admin confirmation with live seat availability updates.
 - **Deployment:** Frontend automated via GitHub Actions to **GitHub Pages**, backend hosted on **Render**, and database on **MongoDB Atlas**.
+
+### **Local AI Assistant — Local LLM & RAG Assistant**
+[![GitHub Repo](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/Harish-kumar99/ai-assistant)
+
+A local, privacy-first AI assistant built with Python, Streamlit, Ollama, ChromaDB and SQLite for general chat and Retrieval-Augmented Generation (RAG) over local PDF documents.
+
+- **Local LLM Inference:** Runs `gemma3:1b` locally via **Ollama** with streaming AI responses and configurable generation settings.
+- **Document Ingestion & Chunking:** Extracts PDF text using **PyMuPDF** (`pymupdf`) and applies heading-aware sentence chunking (`chunk_size=500`).
+- **Embeddings & Vector Search:** Generates local embeddings with **Nomic Embed Text** (`nomic-embed-text`) and stores them in persistent **ChromaDB** (`./chroma_db`) for semantic search (top-5 retrieval with a `0.9` distance threshold).
+- **Grounded RAG Q&A:** Answers strictly from retrieved document context with follow-up question topic tracking.
+- **Interface & Persistence:** **Streamlit** UI supporting both **Normal Chat** and **Document Q&A** modes, backed by **SQLite** (`chatbot.db`) for persistent conversation history accessible from the sidebar.
 
 ## 🏆 Achievements
 
